@@ -28,3 +28,9 @@ First prompt: "Create a Printer class that extends Visitor. This class must have
 *   **Printer** : the class printer
 *   **Javadoc** : comments and javadoc for the file created
 *   **Junit**   :  tests adaptation
+
+Prompt: "Delete the current printing method, then add an “accept” method to join the visitor and use it."
+
+**Key Contributions:**
+
+*   **Printer** : Integration of the printer visitor in the calculator
