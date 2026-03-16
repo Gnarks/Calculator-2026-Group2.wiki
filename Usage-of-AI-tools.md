@@ -35,7 +35,7 @@ Prompt: "Delete the current printing method, then add an “accept” method to 
 
 *   **Printer** : Integration of the printer visitor in the calculator
 
-### March 16, 2026: Testing
+### March 16, 2026: Testing (complex numbers)
 
 Prompt: "Complete the tests using Cucumber : do one test for each operation with complex numbers."
 
