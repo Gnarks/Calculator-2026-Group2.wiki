@@ -34,3 +34,12 @@ Prompt: "Delete the current printing method, then add an “accept” method to 
 **Key Contributions:**
 
 *   **Printer** : Integration of the printer visitor in the calculator
+
+### March 16, 2026: Testing
+
+Prompt: "Complete the tests using Cucumber : do one test for each operation with complex numbers."
+
+**Key Contributions:**
+
+*   **calculator.feature** : 4 tests
+*   **calculatorSteps** : creation of the expression with complex numbers given a text.
