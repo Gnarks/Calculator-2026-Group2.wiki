@@ -43,3 +43,11 @@ Prompt: "Complete the tests using Cucumber : do one test for each operation with
 
 *   **calculator.feature** : 4 tests
 *   **calculatorSteps** : creation of the expression with complex numbers given a text.
+
+### March 24, 2026: Completion of the visitors methods
+
+Prompt: "Based on the two existing methods, implement visitor's methods for each remaining grammar rule using the existing labels"
+
+**Key Contributions:**
+
+*   **ParserVisitor.java** : All the remaining visitors
