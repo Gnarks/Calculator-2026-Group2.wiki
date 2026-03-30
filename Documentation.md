@@ -1,1 +1,5 @@
 Group members must use the Wiki tab to provide detailed information about the mechanisms that have been used and put in place for ensuring and keeping track of the quality (e.g., which static and dynamic quality analysis tools have been used), test coverage (which testing frameworks were used and how was test coverage guaranteed and maintained), AI usage (see point 9 above). This documentation must be kept up-to-date throughout the project.
+
++
+
+End-user documentation. The project should come with user instructions as to how to use specific implemented functionalities, especially if these functionalities may not be intuitive in use, or may necessitate specific instructions to be used properly. Each group can decide how to provide these instructions (e.g. textually in the Wiki, or through a video presenting a live demo of how to use all functionalities that are part of the final release).
