@@ -63,3 +63,15 @@ Prompt: "Create a UnaryOperation Class based on the existing Operation class and
 *   **functions** : a class for each of the trigonemetric functions
 *   **Visitors** : visitor adaptation (so that they can accept unary operations)
 *   **JUnit** : basic tests for each of the functions
+
+
+### APRIL 5, 2026: Creation of the random functions
+
+Prompt: "By using RandomGenerator.java, create the functions randint, randcomplex, randrat and randreal. You should update the visitors too."
+
+**Key Contributions:**
+
+*   **RandomFunction.java** : the file RandomFunction which implements Expression
+*   **functions** : a class for each of the random functions (int, reals, rationals, complexs)
+*   **Visitors** : visitor adaptation (so that they can accept these new functions)
+*   **JUnit** : basic tests for each of the functions
