@@ -53,7 +53,7 @@ Prompt: "Based on the two existing methods, implement visitor's methods for each
 *   **ParserVisitor.java** : All the remaining visitors.
 
 
-### March 28, 2026: Creation of the UnaryOperation class and trigonometric functions
+### March 28, 2026: Creation of the UnaryOperation class and trigonometric functions
 
 Prompt: "Create a UnaryOperation Class based on the existing Operation class and add the trigonometric functions (cos, sin, arcsin, arcos, tan, arctan)."
 
@@ -65,7 +65,7 @@ Prompt: "Create a UnaryOperation Class based on the existing Operation class and
 *   **JUnit** : basic tests for each of the functions.
 
 
-### April 5, 2026: Creation of the random functions
+### April 5, 2026: Creation of the random functions
 
 Prompt: "By using RandomGenerator.java, create the functions randint, randcomplex, randrat and randreal. You should update the visitors too."
 
