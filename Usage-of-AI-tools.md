@@ -75,3 +75,12 @@ Prompt: "By using RandomGenerator.java, create the functions randint, randcomple
 *   **functions** : a class for each of the random functions (int, reals, rationals, complexs)
 *   **Visitors** : visitor adaptation (so that they can accept these new functions)
 *   **JUnit** : basic tests for each of the functions
+
+### April 6, 2026: Completion of javadoc
+
+Prompt: "Add javadoc for all the random funtions"
+
+**Key Contributions:**
+
+*   **Javadocs** : Docstring added with a description of the function, parameters, return, ...
+
