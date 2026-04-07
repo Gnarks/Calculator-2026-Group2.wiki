@@ -41,7 +41,9 @@ The model used was Gemini 3 Pro (paid version) with the following prompt : "Help
 
 ### March 10, 2026 : Web-based GUI
 AI was used to help create the "help" section, the z-index effect, and the CSS to match the created design. Model was Gemini 3 Pro.  
-Prompt was : "Create a help section with z-index effect and generate CSS in order to match the calculator design"
+Prompt was : "Create a help section with z-index effect and generate CSS in order to match the calculator design"  
+A separate prompt was : "Help me changing the DEL button behaviour, as on a regular calculator : when a calculation is finished, the result is printed and the DEL button should not then delete only the last character but clear all the display. "  
+This changed the JavaScript logic adding a variable `isResultState` which is used to check if display displays a result or not. 
 
 ### March 16, 2026: Testing (complex numbers)
 
