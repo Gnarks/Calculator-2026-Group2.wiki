@@ -35,6 +35,14 @@ Prompt: "Delete the current printing method, then add an “accept” method to 
 
 *   **Printer** : Integration of the printer visitor in the calculator
 
+### March 9, 2026: Web-based GUI
+AI was used to help generate CSS code based on a template (HTML) for the graphical user interface of the calculator. 
+The model used was Gemini 3 Pro (paid version) with the following prompt : "Help me generate CSS code to make a modern gui for this calculator". AI also adapted the base template. 
+
+### March 10, 2026 : Web-based GUI
+AI was used to help create the "help" section, the z-index effect, and the CSS to match the created design. Model was Gemini 3 Pro.  
+Prompt was : "Create a help section with z-index effect and generate CSS in order to match the calculator design"
+
 ### March 16, 2026: Testing (complex numbers)
 
 Prompt: "Complete the tests using Cucumber : do one test for each operation with complex numbers."
@@ -64,6 +72,8 @@ Prompt: "Create a UnaryOperation Class based on the existing Operation class and
 *   **Visitors** : visitor adaptation (so that they can accept unary operations)
 *   **JUnit** : basic tests for each of the functions.
 
+### April 2, 2026 : Adding the scientifics buttons to the GUI
+AI helped to adapt the CSS code when adding all the scientifics buttons (cos, sin,..). Helped to manage the placement of each of these, in a grid. 
 
 ### April 5, 2026: Creation of the random functions
 
