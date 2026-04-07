@@ -94,3 +94,6 @@ Prompt: "Add javadoc for all the random funtions"
 
 *   **Javadocs** : Docstring added with a description of the function, parameters, return, ...
 
+### April 7, 2026 : Random number generator CSS
+AI was used to add CSS code for the random number generator. Model used was Gemini 3 Pro.  
+Prompt was : "Help me create a button random generator, having the same CSS design as the page and having the same behaviour as the help button, with the z-index effect. User can select the number type, the max (> 0) and the seed which is optional"
