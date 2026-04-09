@@ -101,5 +101,13 @@ AI was used to add CSS code for the random number generator. Model used was Gemi
 Prompt was : "Help me create a button random generator, having the same CSS design as the page and having the same behaviour as the help button, with the z-index effect. User can select the number type, the max (> 0) and the seed which is optional"
 
 ### April 9, 2026 : GUI doc for the WIKI 
+Prompt: "Add Junit Tests for the functions, the random generator and the CLI. Add tests with cucumber too."
+
+**Key Contributions:**
+
+*   **Java files:** TestAtomCaster.java, TestFunctionConversions.java
+
 AI was used to add the documentation of the frontend. All content was manually reviewed, edited for accuracy
 Prompt was : "Help me adding some documentation about this graphical user interface". Model used was Gemini Flash (free tier)
+
+
