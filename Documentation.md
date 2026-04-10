@@ -130,6 +130,7 @@ The frontend is a Graphical User Interface (GUI) built with **Vue.js 3** that al
 ###  Getting Started
 * **Environment Detection:** The UI is "environment-aware." It automatically switches between `http://localhost:1523/api` (Development) and secure `/api` (Production) based on the build context.
 * **Dependencies:** Managed via **npm**, using **Axios** for asynchronous communication and **Vite** for optimized performance.
+* **Run the backend**: since the folder `backend` run `mvn spring-boot:run`.
 
 ### User Instructions
 1.  **Standard operations:** Use the numeric keypad and basic operators (+, -, x, /).
