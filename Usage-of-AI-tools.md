@@ -5,7 +5,7 @@ This page documents the use of Artificial Intelligence (AI) tools in the develop
 ## Tools Used
 
 *   **GitHub Copilot**: Used for code completion, refactoring, and generating documentation drafts.
-*   **Model**: Gemini 3 Pro / GPT 5.2 (via Copilot) / Claude Opus 4.5.
+*   **Model**: Gemini 3 Pro / GPT 5.2 (via Copilot) / Claude Opus 4.5 / ChatGPT Plus.
 
 ## Usage Log
 
@@ -111,11 +111,13 @@ AI was used to add the documentation of the frontend. All content was manually r
 Prompt was : "Help me adding some documentation about this graphical user interface". Model used was Gemini Flash (free tier)
 
 ### April 10, 2026 : Generation of unit test
-AI was used to generate the testSignedAtom_withConstantsAndMultipleMinus test in the TestParserVisitor test class. Model used was GPT (paid version)
+AI was used to generate the testSignedAtom_withConstantsAndMultipleMinus test in the TestParserVisitor test class. Model used was ChatGPT Plus (paid version)
 Prompt : "Generate a unit test that covers this method (refering to the visitINSignedAtom method in ParseVisitor class".
 
 **Key Contributions:**
 
 *   **Java file :** TestParserVisitor.java
 
+### April 10, 2026 : Revision of API wiki section
+AI was used to review and improve the API wiki section, mainly to correct typos and grammatical errors. The model used was ChatGPT Plus (paid version).
 
