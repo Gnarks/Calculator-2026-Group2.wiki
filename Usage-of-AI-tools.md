@@ -120,4 +120,5 @@ Prompt : "Generate a unit test that covers this method (refering to the visitINS
 
 ### April 10, 2026 : Revision of API wiki section
 AI was used to review and improve the API wiki section, mainly to correct typos and grammatical errors. The model used was ChatGPT Plus (paid version).
+Prompt : "Is this sentence grammaticaly correct and appropriated in the context of an API documentation ? <sentence>"
 
