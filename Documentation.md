@@ -57,6 +57,70 @@ Currently, the Vue.js frontend primarily relies on manual testing.
 ---
 ---
 # 2) End User Documentation
+## Technical Setup & Execution
+
+### Prerequisites
+- **Java 25** (backward compatible, but 25 is recommended)
+- **Maven** (for compiling and managing Java dependencies)
+- **Node.js and npm** (for the Vue.js frontend)
+- **Docker & Docker Compose** (for production server containerization)
+
+### Compilation and Testing
+To compile the project and install all required dependencies (including JUnit and Cucumber):
+```bash
+cd backend
+mvn clean install
+```
+To execute the test suite (Unit tests & BDD scenarios) and generate the JaCoCo code coverage report:
+```bash
+cd backend
+mvn test
+```
+---
+
+## Command Line Interface (CLI)
+
+For users who prefer the terminal, the application provides an interactive CLI module.
+
+### Starting the CLI
+Make sure you are in the `backend` directory and run:
+```bash
+mvn exec:java
+```
+
+### CLI Usage & Commands
+Once the CLI is running, you will see a `calc>` prompt. You can evaluate mathematical expressions directly.
+
+**General Commands:**
+*   `calc> <expression>` : Evaluates the mathematical expression.
+*   `calc> eval <expression>` : Explicitly evaluates the expression (same as above).
+*   `calc> precision <number>` : Sets the floating-point precision to `<number>` digits after the comma.
+*   `calc> mode <mode>` : Sets the angle mode to RAD or DEG.
+*   `calc> help` : Displays the interactive help message.
+*   `calc> exit` : Exits the calculator session safely.
+
+**Available Operators:**
+*   `+` (Addition), `-` (Subtraction), `*` (Multiplication), `//` (Division), `**` (Power)
+
+**Available Functions:**
+*   **Trigonometric**: `sin(x)`, `cos(x)`, `tan(x)`
+*   **Inverse trigonometric**: `asin(x)`, `acos(x)`, `atan(x)`
+*   **Hyperbolic**: `sinh(x)`, `cosh(x)`, `tanh(x)`
+*   **Logarithms**: `ln(x)`, `log(x)`
+*   **Square root**: `sqrt(x)`
+*   **Random Generators**: 
+    *   `randint(max)` or `randint(seed, max)`: Random integer in [0, max]
+    *   `randrat(max)` or `randrat(seed, max)`: Random rational a/b
+    *   `randreal()` or `randreal(seed)`: Random real in [0, 1]
+    *   `randcomplex()` or `randcomplex(seed)`: Random complex a + ib
+
+**Constants & Numbers:**
+*   `pi` (Archimedes' constant 3.1415...)
+*   `e` (Euler's number 2.7182...)
+*   `i` (Imaginary unit)
+*   Standard integers and decimals are supported natively (e.g. 42, 3.14).
+
+---
 
 ## Frontend web interface doc
 
