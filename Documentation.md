@@ -152,3 +152,18 @@ The frontend is a Graphical User Interface (GUI) built with **Vue.js 3** that al
 * **Visual Feedback:** If an expression is mathematically invalid (e.g., division by zero) or if the backend server is unreachable, the display will show `Error`.
 * **Request Validation:** The UI prevents empty or invalid random generation requests (e.g., negative max values) before they reach the API.
 
+---
+
+## REST API doc
+
+The REST API is implemented using **Spring Boot**, a Java-based framework that relies on a routing and service architecture.
+
+### Launch the server
+* The API server can be started using the command `mvn spring-boot:run`. After launching the server, the API will be accessible at `localhost:1523`.
+
+### Provided services
+The following list presents the services currently provided by the API and the requests required to access them.
+* **Ping**: Available at the `/api/ping` endpoint. This endpoint simply returns the value `pong`. It can be used to verify that the server is running.
+* **Expression evaluation** : Accessible via the route `/api/evaluate`. This endpoint requires a **POST** request with a body containing the parameters   `expression` and `precision`. The response contains the evaluation result and a success code. The success code is 1 if the evaluation succeeded and 0 otherwise. If the evaluation fails, the result field will be empty. 
+* **Random number generator** : Accessible via the route `/api/random`. This endpoint uses a `GET` request and requires the parameters `type` and `max`, which represent the type of number to generate and the maximum value it can reach. The type field accepts the following values: `INTEGER`, `RATIONAL`, `REAL`, and `COMPLEX`. Real numbers are always generated in the range `[0, 1]`. For complex numbers, both the real and imaginary parts are generated within the same range. An optional `seed` parameter can also be provided to initialize the random number generator. The response contains the generated number and the same success code described above. (example request : `localhost:1523/api/random?type=INTEGER&max=100&seed=64952`
+* **Angle representation mode**: Available at the `/api/setAngleMode` endpoint. This endpoint requires a **POST** request with a body containing the `angleMode` parameter. The accepted values are `DEG` and `RAD`. The API validates the value and updates the calculator context accordingly.
