@@ -1,10 +1,62 @@
-Group members must use the Wiki tab to provide detailed information about the mechanisms that have been used and put in place for ensuring and keeping track of the quality (e.g., which static and dynamic quality analysis tools have been used), test coverage (which testing frameworks were used and how was test coverage guaranteed and maintained), AI usage (see point 9 above). This documentation must be kept up-to-date throughout the project.
-
-+
-
-End-user documentation. The project should come with user instructions as to how to use specific implemented functionalities, especially if these functionalities may not be intuitive in use, or may necessitate specific instructions to be used properly. Each group can decide how to provide these instructions (e.g. textually in the Wiki, or through a video presenting a live demo of how to use all functionalities that are part of the final release).
+# Documentation
+- 1) Quality Assurance and Test Coverage Documentation
+- 2) End User Documentation
 
 ---
+
+# 1) Quality Assurance and Test Coverage Documentation
+
+This document outlines the mechanisms, tools, and practices implemented to ensure software quality, security, and maintain test coverage across this project.
+
+## 1. Quality Analysis and Security Tools
+
+### 1.1 Static Code Analysis
+
+*   **SonarCloud**: We use SonarCloud for continuous inspection of code quality. It performs static code analysis to detect bugs, code smells, and security vulnerabilities in the Java codebase.
+*   **GitHub CodeQL**: Integrated into our CI/CD pipeline (`.github/workflows/codeql.yml`), CodeQL is a semantic code analysis engine that runs on a schedule and on pull requests to discover critical vulnerabilities across the codebase, ensuring high security standards are maintained.
+*   **PMD Analysis**: We utilize PMD (`.github/workflows/pmd_analysis.yml`) to scan our Java code for common flaws and error-prone patterns. The build is configured to automatically fail if there are 50 or more violations, enforcing a strict baseline for code cleanliness. PMD results are exported as SARIF files and uploaded to GitHub's code scanning dashboard.
+
+### 1.2 Dependency Management & Supply Chain Security
+
+*   **Dependabot**: We use GitHub Dependabot (`.github/dependabot.yml`) configured to run weekly. It automatically creates pull requests to keep our Maven dependencies and GitHub Actions up to date, limiting open PRs to 10 per ecosystem to keep updates manageable.
+*   **Dependency Review Action**: Configured in `.github/workflows/dependency-review.yml`, this action intercepts pull requests and scans dependency manifest changes. It blocks PRs that introduce known-vulnerable package versions into our repository.
+*   **OSSF Scorecard**: We integrate the OpenSSF Scorecard (`.github/workflows/scorecard.yml`) to continuously assess our supply-chain security practices. Running weekly or on pushes to our core branches, it audits outbound calls and checks repository hygiene, exporting the results to GitHub's built-in code scanning dashboard.
+
+## 2. Test Coverage and Frameworks
+
+### 2.1 Testing Frameworks
+
+The backend is extensively tested using a combination of unit testing and Behavior-Driven Development (BDD) frameworks:
+
+*   **JUnit 5 (Jupiter)**: Used as the primary framework for writing and executing unit tests in the Java backend. 
+*   **Cucumber**: Utilized for Behavior-Driven Development (BDD). It allows us to write acceptance tests in plain text (Gherkin syntax), making the test scenarios readable and understandable by all stakeholders.
+
+### 2.2 Test Coverage Measurement
+
+To guarantee and maintain test coverage, we employ the following tools:
+
+*   **JaCoCo (Java Code Coverage)**: Our Maven build configuration integrates the `jacoco-maven-plugin`. JaCoCo generates detailed test coverage reports (`target/site/jacoco`), allowing us to monitor which parts of our codebase are covered by tests and identify areas that need more testing.
+*   **Maven Cucumber Reporting**: We use the `maven-cucumber-reporting` plugin to generate rich, visual HTML reports from the Cucumber JSON execution results. These reports provide a clear overview of feature and scenario pass/fail rates.
+
+---
+
+## 3. Continuous Integration and Deployment
+
+Our project leverages GitHub Actions to automate the execution of tests and quality checks on every push and pull request. This ensures that no code is merged without passing all quality gates.
+
+*   **Automated Deployment**: We have set up an automated deployment workflow (`.github/workflows/Deployment.yml`) that triggers on any push to the `master` branch.
+*   **Deployment Mechanism**: It uses an SSH Action (`appleboy/ssh-action`) to connect to the designated host (`joselin`), pulls the latest changes from the master branch, reconstructs and restarts the containerized application using `docker compose up -d --build`, and safely prunes unused Docker images.
+
+---
+
+## 4. Frontend Quality
+
+Currently, the Vue.js frontend primarily relies on manual testing.
+
+
+---
+---
+# 2) End User Documentation
 
 ## Frontend web interface doc
 
