@@ -45,7 +45,8 @@ To guarantee and maintain test coverage, we employ the following tools:
 Our project leverages GitHub Actions to automate the execution of tests and quality checks on every push and pull request. This ensures that no code is merged without passing all quality gates.
 
 *   **Automated Deployment**: We have set up an automated deployment workflow (`.github/workflows/Deployment.yml`) that triggers on any push to the `master` branch.
-*   **Deployment Mechanism**: It uses an SSH Action (`appleboy/ssh-action`) to connect to the designated host (`joselin`), pulls the latest changes from the master branch, reconstructs and restarts the containerized application using `docker compose up -d --build`, and safely prunes unused Docker images.
+*   **Deployment Mechanism**: A Dockerfile is configured in the front and backend section of the project. The docker Compose file at the source of the project bootstraps the API first and only start the GUI when the API is up. The proxy docker network is to be shared with the reverse proxy to enable both the API and GUI to communicate through the reverse-proxy. Doing so permits to have SSL configured even if the backend only accepts http requests.
+*   **Deployment from the workflow**: It uses a simple scheme by : first, connecting to the designated host (stored in GitHub secrets). Then pulling the latest changes from the master branch and finally by reconstructing and restarting the containerized application using `docker compose up -d --build`.
 
 ---
 
