@@ -110,4 +110,12 @@ Prompt: "Add Junit Tests for the functions, the random generator and the CLI. Ad
 AI was used to add the documentation of the frontend. All content was manually reviewed, edited for accuracy
 Prompt was : "Help me adding some documentation about this graphical user interface". Model used was Gemini Flash (free tier)
 
+### April 10, 2026 : Generation of unit test
+AI was used to generate the testSignedAtom_withConstantsAndMultipleMinus test in the TestParserVisitor test class. Model used was GPT (paid version)
+Prompt : "Generate a unit test that covers this method (refering to the visitINSignedAtom method in ParseVisitor class".
+
+**Key Contributions:**
+
+*   **Java file :** TestParserVisitor.java
+
 
